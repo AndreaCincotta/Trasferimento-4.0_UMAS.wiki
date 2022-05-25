@@ -6,4 +6,5 @@ Questo software utilizza i seguenti driver ODBC a 32 bit di Windows:
 * SQL driver
 * Microsoft Access Driver (*.mdb, *.accdb)
 
-I driver presenti nel sistema possono essere visionati in dettaglio tramite il pannello di controllo andando su Pannello di controllo -> Sistema e sicurezza -> Strumenti di amministrazione -> ODBC Data Sources (32-bit)
+I driver presenti nel sistema possono essere visionati in dettaglio tramite il pannello di controllo andando su:
+`Pannello di controllo -> Sistema e sicurezza -> Strumenti di amministrazione -> ODBC Data Sources (32-bit)`

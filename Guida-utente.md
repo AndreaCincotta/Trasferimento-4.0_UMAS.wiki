@@ -88,6 +88,38 @@ Ovviamente questi servono solo ad evitare errori palesi, non c'è nessuna garanz
 ![GUI_configurazione_scegli_accdb](https://user-images.githubusercontent.com/48367624/170299055-755b9648-1bf1-491d-86aa-e05f04132afa.PNG)
 *finestra per la scelta del file ACCDB*
 
-Per quanto riguarda la scelta del database Access, non serve scrivere il nuovo path assoluto ma si può scegliere tramite un'apposita finestra di selezione file che si apre cliccando sul tasto 'scegli file'. Una volta scelto il file ACCDB e aver cliccato apri il suo path apparirà in accanto alla casella 'nuovo database Access', per confermare bisogna infine premere il tasto 'conferma nuovo file' e quinsi 'Sì' nella finestra di conferma. 
+Per quanto riguarda la scelta del database Access, non serve scrivere il nuovo path assoluto ma si può scegliere tramite un'apposita finestra di selezione file che si apre cliccando sul tasto 'scegli file'. Una volta scelto il file ACCDB e aver cliccato apri il suo path apparirà in accanto alla casella 'nuovo database Access', per confermare bisogna infine premere il tasto 'conferma nuovo file' e quindi 'Sì' nella finestra di conferma.
+
+Infine, è presente sulla parte superiore destra della scheda un tasto per il reset delle impostazioni di default che ricarica tutte i valori presenti nel file `default_parameters.ini` letto in avvio di programma. Anche in questo caso a seguito del click apparirà una finestra di conferma in cui è possibile confermare o annullare l'operazione.
+
+![GUI_configurazione_reset_default](https://user-images.githubusercontent.com/48367624/170300071-9920b792-b133-43d2-a846-473fbb8b252b.PNG)
+*impostazioni di default resettate*
+
+
+### Minimizzazione e chiusura dell'applicazione
+
+Il programma si presenta come una normale finestra che può quindi essere minimizzata tramite l'icone (-) nella barra delle applicazioni, tuttavia per la sua natura è più conveniente poterla minimizzare nell'area delle notifiche.
+
+Se infatti si preme l'icona (X) il programma non viene arrestato, viene invece chiesto di scegliere se:
+* uscire
+* minimizzare il programma
+* annullare l'operazione
+
+![GUI_chiusura_scelta](https://user-images.githubusercontent.com/48367624/170302611-dd6a832b-c351-43ea-bee4-710d3e0d0b8b.PNG)
+*possibili scelte*
+
+Mentre il primo e l'ultimo caso sono auto esplicativi, se si scegli "No" il programma verrà minimizzato nell'area delle notifiche.
+
+![GUI_area_notifiche](https://user-images.githubusercontent.com/48367624/170303925-0393b2f9-9b5d-4180-a991-1ee3da657855.png)
+*applicazione nell'area delle notifiche*
+
+Una volta fatto, l'applicazione può essere nuovamente mostrata un semplice click o con click destro -> 'Mostra applicazione'. Da questo momento in poi inoltre l'icone (X) non chiuderà più il programma ma avrà come effetto la minimizzazione nell'area delle notifiche, l'unico modo per arrestarlo è fare click destro e quindi scegliere 'Esci'.
+
+
+![GUI_area_notifiche_menu](https://user-images.githubusercontent.com/48367624/170304772-29230d0e-54f6-4f12-b328-7da74d0ac66a.png)
+*mostra o chiudi il programma una volta che questo è nell'area delle notifiche*
+
+I tasti per minimizzare (-) oppure ingrandire (□) sono invece sempre funzionanti come al solito.
+
 
 END

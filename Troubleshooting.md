@@ -31,7 +31,7 @@ Le righe del tipo:
 ~~~
 [2022-05-25 16:48:00] INFO [api_logger:58] +++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
 ~~~
-separano le esecuzioni delle varie procedure che si susseguono.
+separano le esecuzioni delle varie procedure che si susseguono, rendendo più chiaro il flusso degli eventi.
 
 Si può notare come in ogni linea, oltre al timestamp, è presente un'indicazione relativa alla severità dell'evento. Durante il normale funzionamento ci si aspetta di trovare solo righe di tipo INFO, mentre la presenza di righe di tipo WARNING indica possibili anomalie, mentre le righe di tipo ERROR indica un fallimento vero e proprio della procedura durante una delle sue fasi.
 

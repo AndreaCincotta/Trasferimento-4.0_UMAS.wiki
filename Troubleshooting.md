@@ -33,7 +33,7 @@ Le righe del tipo:
 ~~~
 separano le esecuzioni delle varie procedure che si susseguono, rendendo più chiaro il flusso degli eventi.
 
-Si può notare come in ogni linea, oltre al timestamp, è presente un'indicazione relativa alla severità dell'evento. Durante il normale funzionamento ci si aspetta di trovare solo righe di tipo INFO, la presenza di righe di tipo WARNING indica possibili anomalie, mentre le righe di tipo ERROR indica un fallimento vero e proprio della procedura durante una delle sue fasi.
+Si può notare come in ogni linea, oltre al timestamp, è presente un'indicazione relativa alla severità dell'evento. Durante il normale funzionamento ci si aspetta di trovare solo righe di tipo INFO, la presenza di righe di tipo WARNING indica possibili anomalie, mentre le righe di tipo ERROR indicano un fallimento vero e proprio della procedura durante una delle sue fasi.
 
 Nel caso si riscontrino problemi, che vengono riportati in prima battuta nel pannello di controllo dell'applicazione, il primo passo è quindi la lettura di `api.log` per stabilire cosa non abbia funzionato ed adottare di conseguenza le opportune contromisure.
 

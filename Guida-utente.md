@@ -111,12 +111,14 @@ Se infatti si preme l'icona (X) il programma non viene arrestato, viene invece c
 Mentre il primo e l'ultimo caso sono auto esplicativi, se si scegli "No" il programma verrà minimizzato nell'area delle notifiche.
 
 ![GUI_area_notifiche](https://user-images.githubusercontent.com/48367624/170303925-0393b2f9-9b5d-4180-a991-1ee3da657855.png)
+
 *applicazione nell'area delle notifiche*
 
 Una volta fatto, l'applicazione può essere nuovamente mostrata un semplice click o con click destro -> 'Mostra applicazione'. Da questo momento in poi inoltre l'icone (X) non chiuderà più il programma ma avrà come effetto la minimizzazione nell'area delle notifiche, l'unico modo per arrestarlo è fare click destro e quindi scegliere 'Esci'.
 
 
 ![GUI_area_notifiche_menu](https://user-images.githubusercontent.com/48367624/170304772-29230d0e-54f6-4f12-b328-7da74d0ac66a.png)
+
 *mostra o chiudi il programma una volta che questo è nell'area delle notifiche*
 
 I tasti per minimizzare (-) oppure ingrandire (□) sono invece sempre funzionanti come al solito.

@@ -49,14 +49,17 @@ Come spiegato nella [precedente sezione](Descrizione-logica), la procedura verr�
 
 Il tasto di stop infatti impedisce solamente di iniziare nuove procedure dal momento in cui è premuto, ma quelle eventualmente già presenti in coda verranno comunque riprovate fin tanto che il programma è in esecuzione.
 
-Infine, è importante precisare che quando vengono cambiate le impostazioni dello scheduler (nella scheda 'Configurazione' meglio descritta in seguito) è necessario un "riavvio" dello scheduler affinché queste abbiano realmente effetto, ovvero serve premere nuovamente il tasto 'START' o 'STOP' perché lo scheduler si aggiorni effettivamente. Per riavvio non si intende quindi che bisogna per forza fermare ed avviare lo scheduler, basta premere uno qualsiasi dei due tasti a prescindere dal fatto che in quel momento sia avviato o meno (chiaramente se si intende non fermarlo si premerà 'START' anche con lo scheduler già avviata, e si potrà subito notare che l'orario per l'attività pianificata sarà aggiornato).
+Infine, è importante precisare che quando vengono cambiate le impostazioni relative all'orario dello scheduler (è possibile farlo nella scheda 'Configurazione' meglio descritta in seguito) è necessario un "riavvio" dello scheduler affinché queste abbiano realmente effetto, ovvero serve premere nuovamente il tasto 'START' o 'STOP' perché lo scheduler si aggiorni effettivamente. Per riavvio non si intende quindi che bisogna per forza fermare ed avviare lo scheduler, basta premere uno qualsiasi dei due tasti a prescindere dal fatto che in quel momento sia avviato o meno (chiaramente se si intende non fermarlo si premerà 'START' anche con lo scheduler già avviata, e si potrà subito notare che l'orario per l'attività pianificata sarà aggiornato).
 
 ![GUI_procedura_auto_stop_nuovo_orario](https://user-images.githubusercontent.com/48367624/170289064-62457203-3f28-4c23-933c-707e3a4af8c3.PNG)
 *in questo caso l'orario è stato cambiato dalle 16:15 dell'immagine precedente alle 17:30, una volta fermato lo scheduler si può notare come il nuovo orario venga mostrato*
 
+Per quanto riguarda invece il tempo tra due tentativi consecutivo, anch'esso facente parte dei parametri dello scheduler, il suo cambiamento ha effetto immediato ovvero ad ogni tentativi viene letto il valore corrente ed usato per impostare l'attesa prima del tentativo successivo.
+
+![GUI_procedura_auto_fallita_nuovo_timer](https://user-images.githubusercontent.com/48367624/170291147-3946a47c-7097-4d75-adb2-d9196ccfb68a.PNG)
+*in questo caso il timer è stato cambiato da 1 a 2 minuti*
 
 
 
-END
 
 END

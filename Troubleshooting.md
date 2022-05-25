@@ -27,10 +27,24 @@ Un esempio di parte del suo contenuto è:
 ~~~
 
 In questo caso possiamo osservare come procedura automatica sia fallita alle 16:48 del 25/05/2022 a causa di un errore nella connessione al database Access, mentre 1 minuto dopo la procedura è stata riprovata in automatico ed è andata a buon fine.
+Le righe del tipo:
+~~~
+[2022-05-25 16:48:00] INFO [api_logger:58] +++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+~~~
+separano le esecuzioni delle varie procedure che si susseguono.
 
 Si può notare come in ogni linea, oltre al timestamp, è presente un'indicazione relativa alla severità dell'evento. Durante il normale funzionamento ci si aspetta di trovare solo righe di tipo INFO, mentre la presenza di righe di tipo WARNING indica possibili anomalie, mentre le righe di tipo ERROR indica un fallimento vero e proprio della procedura durante una delle sue fasi.
 
 Nel caso si riscontrino problemi, che vengono riportati in prima battuta nel pannello di controllo dell'applicazione, il primo passo è quindi la lettura di `api.log` per stabilire cosa non abbia funzionato ed adottare di conseguenza le opportune contromisure.
 
 
-END
+### Un possibile problema noto
+
+È possibile incappare nell'errore del tipo:
+`[Microsoft][ODBC Microsoft Access Driver]General error Unable to open registry key Temporary (volatile)`
+
+che è dovuto generalmente dalla mancanza di un appropriato permesso per una chiave nel registro di sistema. La soluzione è semplice ed è visionabile, con la relativa spiegazione, ai seguenti link:
+* [link 1](http://support.sas.com/kb/40/228.html)
+* [link 2](https://stackoverflow.com/questions/26244425/general-error-unable-to-open-registry-key-temporary-volatile-from-access)
+
+Per quanto è stato provato, non si tratta di un problema che appare ciclicamente, dunque, se presente, sarà evidente subito alla prima prova e si potrà quindi risolvere con facilità ed in modo definitivo.

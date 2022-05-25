@@ -26,7 +26,7 @@ Un esempio di parte del suo contenuto è:
 [2022-05-25 16:49:00] INFO [api_logger:74] +++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
 ~~~
 
-In questo caso possiamo osservare come procedura automatica sia fallita alle 16:48 del 25/05/2022 a causa di un errore nella connessione al database Access, mentre 1 minuto dopo la procedura è stata riprovata in automatico ed è andata a buon fine.
+In questo caso possiamo osservare come la procedura automatica sia fallita alle 16:48 del 25/05/2022 a causa di un errore nella connessione al database Access, mentre 1 minuto dopo la procedura è stata riprovata in automatico ed è andata a buon fine.
 Le righe del tipo:
 ~~~
 [2022-05-25 16:48:00] INFO [api_logger:58] +++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++

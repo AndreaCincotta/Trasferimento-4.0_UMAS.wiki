@@ -108,7 +108,7 @@ Se infatti si preme l'icona (X) il programma non viene arrestato, viene invece c
 ![GUI_chiusura_scelta](https://user-images.githubusercontent.com/48367624/170302611-dd6a832b-c351-43ea-bee4-710d3e0d0b8b.PNG)
 *possibili scelte*
 
-Mentre il primo e l'ultimo caso sono auto esplicativi, se si scegli "No" il programma verrà minimizzato nell'area delle notifiche.
+Mentre il primo e l'ultimo caso sono auto esplicativi, se si sceglie "No" il programma verrà minimizzato nell'area delle notifiche.
 
 ![GUI_area_notifiche](https://user-images.githubusercontent.com/48367624/170303925-0393b2f9-9b5d-4180-a991-1ee3da657855.png)
 

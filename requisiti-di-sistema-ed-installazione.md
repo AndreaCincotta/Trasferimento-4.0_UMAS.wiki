@@ -48,7 +48,7 @@ Nella prima sezione troviamo i parametri per la connessione al server SQL:
 Nella seconda sezione troviamo i parametri per la connessione al database Access (locale):
 * default_database_path   : path assoluto del database ACCDB
 
-Nell'ultima sezione troviamo i parametri dello scheduler, che saranno discussi nel dettaglio nella prossima sezione:
+Nell'ultima sezione troviamo i parametri dello scheduler, che saranno discussi nel dettaglio nella [prossima sezione](descrizione-logica):
 * default_interval_minutes: minuti che intercorrono tra due esecuzioni consecutive di una procedura giornaliera in caso di fallimento di quest'ultima
 * default_trigger_hour    : ora in cui è programmata la procedura giornaliera (00-23)
 * default_trigger_minutes : minuto in cui è programmata la procedura giornaliera (00-59)
@@ -59,5 +59,13 @@ Per ottenere quindi tali informazione, e assicurarsi contestualmente della corre
 
 ![SQL_server_configurazione](https://user-images.githubusercontent.com/48367624/170247714-76d69fd0-0214-4a15-a31a-dd1a93390150.PNG)
 *esempio di configurazione corretta del server SQL*
+
+Impostare infine l'orario a cui si vuole avviare il trasferimento automatica giornaliero tramite gli ultimi due parametri 'default_trigger_hour' e 'default_trigger_minutes', oltre al tempo di attesa per la ripetizione della procedura in caso di fallimento tramite 'default_interval_minutes'.
+
+ILIHNGF
+
+Come sarà dettagliatamente chiarito nelle seguenti sezioni, tali parametri sono le impostazioni di default che il programma carica al suo avvio, leggendo il file 'default_parameters.ini', e che possono essere cambiati in ogni momento a run-time tramite l'apposita sezione della GUI.
+Si noti che, a differenza della loro modifica tramite interfaccia grafica, l'editing del file INI non è in alcun modo soggetto a controlli relativi ad eventuali di formato, e bisogna porre quindi particolare attenzione durante la sua modifica.
+Nel utilizzo tipico di questo programma, si rende necessario modificare questo file di configurazione solo una volta in fase di installazione, in quanto ulteriori modifiche servono solo nel caso in cui cambi 
 
 end

@@ -88,7 +88,7 @@ Ovviamente questi controlli servono solo ad evitare errori palesi, ma non c'è n
 ![GUI_configurazione_scegli_accdb](https://user-images.githubusercontent.com/48367624/170299055-755b9648-1bf1-491d-86aa-e05f04132afa.PNG)
 *finestra per la scelta del file ACCDB*
 
-Per quanto riguarda la scelta del database Access, non serve scrivere il nuovo path assoluto ma si può scegliere tramite un'apposita finestra di selezione file che si apre cliccando sul tasto 'scegli file'. Una volta scelto il file ACCDB e aver cliccato 'Apri' il suo path apparirà in accanto alla casella 'nuovo database Access', per confermare bisogna infine premere il tasto 'conferma nuovo file' e quindi 'Sì' nella finestra di conferma.
+Per quanto riguarda la scelta del database Access, non serve scrivere il nuovo path assoluto ma si può scegliere tramite un'apposita finestra di selezione file che si apre cliccando sul tasto 'scegli file'. Una volta scelto il file ACCDB e aver cliccato 'Apri' il suo path apparirà accanto alla casella 'nuovo database Access', per confermare bisogna infine premere il tasto 'conferma nuovo file' e quindi 'Sì' nella finestra di conferma.
 
 Infine, è presente sulla parte superiore destra della scheda un tasto per il reset delle impostazioni di default che ricarica tutte i valori presenti nel file `default_parameters.ini` letto in avvio di programma. Anche in questo caso a seguito del click apparirà una finestra di conferma in cui è possibile confermare o annullare l'operazione.
 

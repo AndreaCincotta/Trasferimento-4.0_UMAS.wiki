@@ -29,7 +29,7 @@ In questo modo è possibile avviare in sicurezza l'applicazione. Per quanto rigu
 2. Cycle
 3. DateProcessed
 
-Le prime due conterranno i dati di processo di interesse ed avranno dunque sostanzialmente la stessa identica struttura delle omonime tabelle in SQL; la terza invece serve a tenere traccia di quali giorni sono già stati processati. La procedura di trasferimento è descritta in dettaglio nella sezione [descrizione logica](descrizione-logica).
+Le prime due conterranno i dati di processo di interesse ed avranno dunque sostanzialmente la stessa identica struttura delle omonime tabelle in SQL; la terza invece serve a tenere traccia di quali giorni sono già stati processati. La procedura di trasferimento è descritta in dettaglio nella sezione [descrizione logica](Descrizione-logica).
 
 Il template vuoto del file Access da utilizzare, denominato 'Database1.accdb', andrà quindi copiato (e possibilmente rinominato con un nome più descrittivo) dove si desidera e costituirà dunque il database target a cui il programma punta per trasferire i dati in automatico con cadenza giornaliera.
 Vale per tale database la stessa indicazione già fatta per la cartella 'dist', ovvero è conveniente posizionare questo file dove non può essere accidentalmente spostato o modificato (può essere utile creare quindi un collegamento per raggiungerlo più facilmente)
@@ -48,7 +48,7 @@ Nella prima sezione troviamo i parametri per la connessione al server SQL:
 Nella seconda sezione troviamo i parametri per la connessione al database Access (locale):
 * default_database_path   : path assoluto del database ACCDB
 
-Nell'ultima sezione troviamo i parametri dello scheduler, che saranno discussi nel dettaglio nella [prossima sezione](descrizione-logica):
+Nell'ultima sezione troviamo i parametri dello scheduler, che saranno discussi nel dettaglio nella [prossima sezione](Descrizione-logica):
 * default_interval_minutes: minuti che intercorrono tra due esecuzioni consecutive di una procedura giornaliera in caso di fallimento di quest'ultima
 * default_trigger_hour    : ora in cui è programmata la procedura giornaliera (00-23)
 * default_trigger_minutes : minuto in cui è programmata la procedura giornaliera (00-59)
@@ -63,7 +63,23 @@ Per ottenere quindi tali informazione, e assicurarsi contestualmente della corre
 Impostare infine l'orario a cui si vuole avviare il trasferimento automatica giornaliero tramite gli ultimi due parametri 'default_trigger_hour' e 'default_trigger_minutes', oltre al tempo di attesa per la ripetizione della procedura in caso di fallimento tramite 'default_interval_minutes'.
 
 ~~~
-ILIHNGFILIHNGF
+[SQL_Server]
+# SQL Server parameters for the connection
+default_server_IP = 127.0.0.1
+default_server_port = 1433
+default_UID = sa
+default_PWD = SYSADM
+
+[Access]
+# Access file parameters for the connection
+default_database_path = C:/Users/Andrea/Documents/Database1.accdb
+
+[scheduler]
+# scheduler timings
+default_interval_minutes = 1
+default_trigger_hour = 16
+default_trigger_minutes = 15
+
 ~~~
 
 Come sarà dettagliatamente chiarito nelle seguenti sezioni, tali parametri sono le impostazioni di default che il programma carica al suo avvio, leggendo il file 'default_parameters.ini', e che possono essere cambiati in ogni momento a run-time tramite l'apposita sezione della GUI.

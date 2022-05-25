@@ -40,7 +40,7 @@ Per quanto riguarda invece il trasferimento automatico, sono presenti due soli p
 ![GUI_procedura_auto_avviata](https://user-images.githubusercontent.com/48367624/170280520-08b95092-a6d3-4881-99a9-6a8c541087b7.PNG)
 *primo avvio della procedura automatica*
 
-Sulla destra sono riportati il numero delle giornata per le quali la procedura è fallita e la loro lista (se esistono). Durante il normale funzionamento non dovrebbe mai accadere di avere procedure in coda (e quindi tentativi di migrazione dei dati falliti) e la loro causa va cercata mediante il file di log per capire quale sia il problema 9ad esempio server irraggiungibile, percorso file errato, ecc.).
+Sulla destra sono riportati il numero delle giornata per le quali la procedura è fallita e la loro lista (se esistono). Durante il normale funzionamento non dovrebbe mai accadere di avere procedure in coda (e quindi tentativi di migrazione dei dati falliti) e la loro causa va cercata mediante il file di log per capire quale sia il problema ad esempio server irraggiungibile, percorso file errato, ecc.).
 
 ![GUI_procedura_auto_fallita](https://user-images.githubusercontent.com/48367624/170285610-cdd98f1e-cb25-4ad7-b4b3-0f544693d30c.PNG)
 *esempio schermata di errore in caso di fallimento*
@@ -60,6 +60,17 @@ Per quanto riguarda invece il tempo tra due tentativi consecutivo, anch'esso fac
 *in questo caso il timer è stato cambiato da 1 a 2 minuti*
 
 
+### Configurazione
+
+In questa seconda scheda della GUI si possono cambiare tutte le impostazioni già precedentemente citate, le quali sono divise in tre sezioni (esattamente come nel file `default_parameters.ini`).
+
+![GUI_configurazione](https://user-images.githubusercontent.com/48367624/170292617-248004f2-01ef-4f79-85ab-d90fa65c7bf0.PNG)
+*scheda per la configurazione*
+
+Per ogni riquadro sono riportate le impostazioni correnti con accanto a delle caselle di testo dove inserire il nuovo valore, mentre sotto è presente un pulsante di conferma.
+
+![GUI_configurazione_conferma_scheduler](https://user-images.githubusercontent.com/48367624/170294352-b1de3493-a4f8-463e-90a0-dcff7d7d1f4f.PNG)
+*a seguito del click sul pulsante di conferma viene visualizzata un'ulteriore finestra di conferma, ciò è valido per tutte e tre le sezioni*
 
 
 END

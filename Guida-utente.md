@@ -54,7 +54,8 @@ Infine, è importante precisare che quando vengono cambiate le impostazioni rela
 ![GUI_procedura_auto_stop_nuovo_orario](https://user-images.githubusercontent.com/48367624/170289064-62457203-3f28-4c23-933c-707e3a4af8c3.PNG)
 *in questo caso l'orario è stato cambiato dalle 16:15 dell'immagine precedente alle 17:30, una volta fermato lo scheduler si può notare come il nuovo orario venga mostrato*
 
-Per quanto riguarda invece il tempo tra due tentativi consecutivi, anch'esso facente parte dei parametri dello scheduler, il suo cambiamento ha effetto immediato ovvero ad ogni tentativo viene letto il valore corrente ed usato per impostare l'attesa prima del tentativo successivo.
+Per quanto riguarda invece il tempo tra due tentativi consecutivi, anch'esso facente parte dei parametri dello scheduler, il suo cambiamento ha effetto immediato, ovvero non appena una procedura fallisce il valore corrente del timer viene letto ed usato per impostare per i tentativi successivi.
+Tuttavia, se si cambia il timer mentre una giornata è già in coda, questa continuerà ad essere riprovata col suo vecchio timer, mentre tutte quelle che entreranno in coda da dopo il cambio useranno effettivamente il nuovo valore del timer.
 
 ![GUI_procedura_auto_fallita_nuovo_timer](https://user-images.githubusercontent.com/48367624/170291147-3946a47c-7097-4d75-adb2-d9196ccfb68a.PNG)
 *in questo caso il timer è stato cambiato da 1 a 2 minuti*

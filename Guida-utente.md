@@ -114,7 +114,7 @@ Mentre il primo e l'ultimo caso sono auto esplicativi, se si sceglie "No" il pro
 
 *applicazione nell'area delle notifiche*
 
-Una volta fatto, l'applicazione può essere nuovamente mostrata un semplice click o con click destro -> 'Mostra applicazione'. Da questo momento in poi inoltre l'icone (X) non chiuderà più il programma ma avrà come effetto la minimizzazione nell'area delle notifiche, l'unico modo per arrestarlo è fare click destro e quindi scegliere 'Esci'.
+Una volta fatto, l'applicazione può essere nuovamente mostrata un semplice click o con click destro -> 'Mostra applicazione'. Da questo momento in poi inoltre l'icona (X) non chiuderà più il programma ma avrà come effetto la minimizzazione nell'area delle notifiche, l'unico modo per arrestarlo è fare click destro e quindi scegliere 'Esci'.
 
 
 ![GUI_area_notifiche_menu](https://user-images.githubusercontent.com/48367624/170304772-29230d0e-54f6-4f12-b328-7da74d0ac66a.png)

@@ -98,7 +98,7 @@ Infine, è presente sulla parte superiore destra della scheda un tasto per il re
 
 ### Minimizzazione e chiusura dell'applicazione
 
-Il programma si presenta come una normale finestra che può quindi essere minimizzata tramite l'icone (-) nella barra delle applicazioni, tuttavia per la sua natura è più conveniente poterla minimizzare nell'area delle notifiche.
+Il programma si presenta come una normale finestra che può quindi essere minimizzata tramite l'icona (-) nella barra delle applicazioni, tuttavia, data la sua natura, è più conveniente poterla minimizzare nell'area delle notifiche.
 
 Se infatti si preme l'icona (X) il programma non viene arrestato, viene invece chiesto di scegliere se:
 * uscire

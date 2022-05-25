@@ -72,7 +72,7 @@ Per ogni riquadro sono riportate le impostazioni correnti con accanto a delle ca
 ![GUI_configurazione_conferma_scheduler](https://user-images.githubusercontent.com/48367624/170294352-b1de3493-a4f8-463e-90a0-dcff7d7d1f4f.PNG)
 *a seguito del click sul pulsante di conferma viene visualizzata un'ulteriore finestra di conferma, ciò è valido per tutte e tre le sezioni*
 
-L'applicazione effettua dei controlli di base sui valori immessi ed impedisce la loro immissione se non sono validi.
+L'applicazione effettua dei controlli di base sui valori immessi ed impedisce il loro utilizzo se non sono validi.
 In particolare viene controllato che:
 * l'indirizzo IP del server SQL sia in formato valido IPV4
 * la porta del server SQL sia un numero positivo

@@ -44,26 +44,26 @@ Per completare l'installazione è necessario editare il file `default_parameters
 
 Nella prima sezione troviamo i parametri per la connessione al server SQL:
 * `default_server_IP`       : indirizzo IP del server SQL
-* default_server_port     : porta del server SQL
-* default_UID             : nome account di accesso del server SQL
-* default_PWD             : password di accesso del server SQL
+* `default_server_port`     : porta del server SQL
+* `default_UID`             : nome account di accesso del server SQL
+* `default_PWD`             : password di accesso del server SQL
 
 Nella seconda sezione troviamo i parametri per la connessione al database Access (locale):
-* default_database_path   : path assoluto del database ACCDB
+* `default_database_path`   : path assoluto del database ACCDB
 
 Nell'ultima sezione troviamo i parametri dello scheduler, che saranno discussi nel dettaglio nella [prossima sezione](Descrizione-logica):
-* default_interval_minutes: minuti che intercorrono tra due esecuzioni consecutive di una procedura giornaliera in caso di fallimento di quest'ultima
-* default_trigger_hour    : ora in cui è programmata la procedura giornaliera (00-23)
-* default_trigger_minutes : minuto in cui è programmata la procedura giornaliera (00-59)
+* `default_interval_minutes`: minuti che intercorrono tra due esecuzioni consecutive di una procedura giornaliera in caso di fallimento di quest'ultima
+* `default_trigger_hour`    : ora in cui è programmata la procedura giornaliera (00-23)
+* `default_trigger_minutes` : minuto in cui è programmata la procedura giornaliera (00-59)
 
 L'individuazione del path assoluto del file ACCDB, una volta che questo è stato rinominato e spostato nella locazione voluta, è immediata; per quanto concerne al server SQL è invece necessario conoscere l'IP della relativa macchina (che deve ovviamente essere impostato come statico) e le credenziali di accesso SQL, nonché la porta impostata per la comunicazione TCP/IP.
 
-Per ottenere quindi tali informazione, e assicurarsi contestualmente della corretta configurazione del protocollo TCP/IP lato server SQL, è sufficiente aprire l'applicativo 'Sql Server Configuration Manager' sulla relativa macchina, navigare in 'Configurazione di rete SQL Server -> Protocolli per SQLEXPRESS' e verificare che il protocollo TCP/IP sia abilitato e che la porta sia impostata su 1433 (porta di default per SQL Server).
+Per ottenere quindi tali informazione, e assicurarsi contestualmente della corretta configurazione del protocollo TCP/IP lato server SQL, è sufficiente aprire l'applicativo 'Sql Server Configuration Manager' sulla relativa macchina, navigare in 'Configurazione di rete SQL Server -> Protocolli per SQLEXPRESS' e verificare che il protocollo TCP/IP sia abilitato e che la porta sia impostata su `1433` (porta di default per SQL Server).
 
 ![SQL_server_configurazione](https://user-images.githubusercontent.com/48367624/170247714-76d69fd0-0214-4a15-a31a-dd1a93390150.PNG)
 *esempio di configurazione corretta del server SQL*
 
-Va impostato infine l'orario a cui si vuole avviare il trasferimento automatica giornaliero tramite gli ultimi due parametri 'default_trigger_hour' e 'default_trigger_minutes', oltre al tempo di attesa per la ripetizione della procedura in caso di fallimento tramite 'default_interval_minutes'.
+Va impostato infine l'orario a cui si vuole avviare il trasferimento automatica giornaliero tramite gli ultimi due parametri `default_trigger_hour` e `default_trigger_minutes`, oltre al tempo di attesa per la ripetizione della procedura in caso di fallimento tramite `default_interval_minutes`.
 
 Ecco come si presenta il file INI inizialmente:
 ~~~
@@ -85,7 +85,7 @@ default_trigger_hour = 16
 default_trigger_minutes = 15
 ~~~
 
-Come sarà meglio chiarito nelle seguenti sezioni, questi parametri sono le impostazioni di default che il programma carica al suo avvio, leggendo il file 'default_parameters.ini', e che possono essere cambiati in ogni momento a run-time tramite l'apposita sezione della GUI.
+Come sarà meglio chiarito nelle seguenti sezioni, questi parametri sono le impostazioni di default che il programma carica al suo avvio, leggendo il file `default_parameters.ini`, e che possono essere cambiati in ogni momento a run-time tramite l'apposita sezione della GUI.
 
 Si noti che, a differenza della modifica tramite interfaccia grafica, l'editing del file INI non è in alcun modo soggetto a controlli relativi ad eventuali errori di formato, e bisogna porre quindi particolare attenzione durante la sua modifica.
 Normalmente comunque si rende necessario modificare questo file di configurazione solo una volta in fase di installazione.

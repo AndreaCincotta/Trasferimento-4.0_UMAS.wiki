@@ -12,7 +12,7 @@ I driver presenti nel sistema possono essere visionati in dettaglio tramite il p
 *esempio di driver per Access presenti*
 
 Nel caso in cui il driver per Access dovesse mancare sarà necessario procedere alla sua installazione, il relativo download è disponibile tramite il sito ufficiale di Microsoft al seguente [link](https://www.microsoft.com/it-it/download/details.aspx?id=13255).
-Assicurarsi di scaricare la versione a 32 bit, ovvero il file 'AccessDatabaseEngine.exe', e procedere quindi con la sua installazione.
+Assicurarsi di scaricare la versione a 32 bit, ovvero il file `AccessDatabaseEngine.exe`, e procedere quindi con la sua installazione.
 
 Per quanto riguarda il driver per SQL denominato 'SQL Server' non è necessario fare nulla in quanto questo è parte integrante del sistema operativo. Si tratta del driver più vecchio della sua categoria ma è perfettamente in grado di interfacciarsi con Microsoft SQL Server 2008 R2, che è il software usato da DMG per l'acquisizione e storicizzazione dei dati di processo.
 
@@ -21,9 +21,9 @@ Non è necessario nessun altro software per eseguire correttamente il programma.
 
 ### Installazione
 
-La cartella 'dist' contiene la cartella 'Trasferimento 4.0', la quale contiene a sua volta l'eseguibile vero e proprio, chiamato 'Trasferimento 4.0.exe', oltre ad una serie di altre cartelle e file di diversa natura necessari al suo corretto funzionamento. Nessuno di questi file deve essere alterato in alcun modo, con l'unica eccezione del file di configurazione denominato 'defualt_parameters.ini', il cui compito verrà descritto nel dettaglio in seguito.
+La cartella `dist` contiene la cartella `Trasferimento 4.0`, la quale contiene a sua volta l'eseguibile vero e proprio, chiamato `Trasferimento 4.0.exe`, oltre ad una serie di altre cartelle e file di diversa natura necessari al suo corretto funzionamento. Nessuno di questi file deve essere alterato in alcun modo, con l'unica eccezione del file di configurazione denominato `defualt_parameters.ini`, il cui compito verrà descritto nel dettaglio in seguito.
 
-Per tale ragione si consiglia caldamente di posizionare la cartella 'dist' in un posto "sicuro", ovvero dove si ritiene sia più difficile che venga spostata o modificata accidentalmente, e di creare da subito un collegamento all'eseguibile 'Trasferimento 4.0.exe' posizionandolo quindi nel desktop o dove si desidera.
+Per tale ragione si consiglia caldamente di posizionare la cartella `dist` in un posto "sicuro", ovvero dove si ritiene sia più difficile che venga spostata o modificata accidentalmente, e di creare da subito un collegamento all'eseguibile `Trasferimento 4.0.exe` posizionandolo quindi nel desktop o dove si desidera.
 In questo modo è possibile avviare in sicurezza l'applicazione. Per quanto riguarda il database Access su cui il programma scriverà di volta in volta i dati di processo, questo deve essere un file ACCDB avente tre tabelle:
 1. Alarm
 2. Cycle
@@ -31,19 +31,19 @@ In questo modo è possibile avviare in sicurezza l'applicazione. Per quanto rigu
 
 Le prime due conterranno i dati di processo di interesse ed avranno dunque sostanzialmente la stessa identica struttura delle omonime tabelle in SQL; la terza invece serve a tenere traccia di quali giorni sono già stati processati. La procedura di trasferimento è descritta in dettaglio nella sezione [descrizione logica](Descrizione-logica).
 
-Il template vuoto del file Access da utilizzare, denominato 'Database1.accdb', andrà quindi copiato (e possibilmente rinominato con un nome più descrittivo) dove si desidera e costituirà dunque il database target a cui il programma punta per trasferire i dati in automatico con cadenza giornaliera.
-Vale per tale database la stessa indicazione già fatta per la cartella 'dist', ovvero è conveniente posizionare questo file dove non può essere accidentalmente spostato o modificato (può essere utile creare quindi un collegamento per raggiungerlo più facilmente)
+Il template vuoto del file Access da utilizzare, denominato `Database1.accdb`, andrà quindi copiato (e possibilmente rinominato con un nome più descrittivo) dove si desidera e costituirà dunque il database target a cui il programma punta per trasferire i dati in automatico con cadenza giornaliera.
+Vale per tale database la stessa indicazione già fatta per la cartella `dist`, ovvero è conveniente posizionare questo file dove non può essere accidentalmente spostato o modificato (può essere utile creare quindi un collegamento per raggiungerlo più facilmente)
 
 ![possibile_installazione](https://user-images.githubusercontent.com/48367624/170239810-f7bcb4c0-e9b4-4ed7-9a7a-9252ca1c92bd.PNG)
-*possibile installazione dove il database e la cartella 'dist' sono copiati nei Documenti dell'utente, mentre un collegamento all'eseguibile è posizionato nel Desktop*
+*possibile installazione dove il database e la cartella `dist` sono copiati nei Documenti dell'utente, mentre un collegamento all'eseguibile è posizionato nel Desktop*
 
-Per completare l'installazione è necessario editare il file 'default_parameters.ini' che è presente in 'dist -> Trasferimento 4.0', tale file contiene infatti 8 parametri (tutti modificabili anche run-time) che regolano il funzionamento di tutto il programma e sono divisi in tre sezioni:
+Per completare l'installazione è necessario editare il file `default_parameters.ini` che è presente in 'dist -> Trasferimento 4.0', tale file contiene infatti 8 parametri (tutti modificabili anche run-time) che regolano il funzionamento di tutto il programma e sono divisi in tre sezioni:
 1. SQL_Server
 2. Access
 3. scheduler
 
 Nella prima sezione troviamo i parametri per la connessione al server SQL:
-* default_server_IP       : indirizzo IP del server SQL
+* `default_server_IP`       : indirizzo IP del server SQL
 * default_server_port     : porta del server SQL
 * default_UID             : nome account di accesso del server SQL
 * default_PWD             : password di accesso del server SQL

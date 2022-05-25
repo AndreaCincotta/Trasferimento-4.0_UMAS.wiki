@@ -1,8 +1,8 @@
 ### Requisiti di sistema
 
-'Trasferimento 4.0' è un eseguibile a 32 bit sviluppato e testato per Windows 10. Il suo utilizzo su versioni differenti di Windows, sebbene tecnicamente possibile senza il bisogno di particolari modifiche, non è stato verificato.
+`Trasferimento 4.0` è un eseguibile a 32 bit sviluppato e testato per Windows 10. Il suo utilizzo su versioni differenti di Windows, sebbene tecnicamente possibile senza il bisogno di particolari modifiche, non è stato verificato.
 
-Questo software utilizza i seguenti driver ODBC a 32 bit di Windows per interfacciarsi con il server SQL ed Access:
+Questo software utilizza i seguenti driver ODBC a 32 bit di Windows per interfacciarsi, rispettivamente, con il server SQL e con Access:
 * SQL Server
 * Microsoft Access Driver (*.mdb, *.accdb)
 
@@ -12,7 +12,7 @@ I driver presenti nel sistema possono essere visionati in dettaglio tramite il p
 *esempio di driver per Access presenti*
 
 Nel caso in cui il driver per Access dovesse mancare sarà necessario procedere alla sua installazione, il relativo download è disponibile tramite il sito ufficiale di Microsoft al seguente [link](https://www.microsoft.com/it-it/download/details.aspx?id=13255).
-Assicurarsi di scaricare la versione a 32 bit, ovvero il file 'AccessDatabaseEngine.exe'
+Assicurarsi di scaricare la versione a 32 bit, ovvero il file 'AccessDatabaseEngine.exe', e procedere quindi con la sua installazione.
 
 Per quanto riguarda il driver per SQL denominato 'SQL Server' non è necessario fare nulla in quanto questo è parte integrante del sistema operativo. Si tratta del driver più vecchio della sua categoria ma è perfettamente in grado di interfacciarsi con Microsoft SQL Server 2008 R2, che è il software usato da DMG per l'acquisizione e storicizzazione dei dati di processo.
 
@@ -21,9 +21,9 @@ Non è necessario nessun altro software per eseguire correttamente il programma.
 
 ### Installazione
 
-La cartella 'dist' contiene la cartella 'Trasferimento 4.0', la quale contiene a sua volta l'eseguibile vero e proprio oltre ad una serie di altre cartelle e file di diversa natura necessari al suo corretto funzionamento. Nessuna di questi file deve essere alterato in alcun modo, con l'unica eccezione del file di configurazione denominato 'defualt_parameters.ini', del quale verrà descritto nel dettaglio il compito in seguito.
+La cartella 'dist' contiene la cartella 'Trasferimento 4.0', la quale contiene a sua volta l'eseguibile vero e proprio, chiamato 'Trasferimento 4.0.exe', oltre ad una serie di altre cartelle e file di diversa natura necessari al suo corretto funzionamento. Nessuno di questi file deve essere alterato in alcun modo, con l'unica eccezione del file di configurazione denominato 'defualt_parameters.ini', il cui compito verrà descritto nel dettaglio in seguito.
 
-Per tale ragione è fortemente consigliato di posizione la cartella 'dist' in un posto "sicuro", ovvero dove si ritiene sia più difficile che venga spostata o modificata accidentalmente, e di creare da subito un collegamento all'eseguibile 'Trasferimento 4.0.exe' e di posizionarlo quindi nel desktop o dove si desidera.
+Per tale ragione si consiglia caldamente di posizionare la cartella 'dist' in un posto "sicuro", ovvero dove si ritiene sia più difficile che venga spostata o modificata accidentalmente, e di creare da subito un collegamento all'eseguibile 'Trasferimento 4.0.exe' posizionandolo quindi nel desktop o dove si desidera.
 In questo modo è possibile avviare in sicurezza l'applicazione. Per quanto riguarda il database Access su cui il programma scriverà di volta in volta i dati di processo, questo deve essere un file ACCDB avente tre tabelle:
 1. Alarm
 2. Cycle
@@ -35,9 +35,12 @@ Il template vuoto del file Access da utilizzare, denominato 'Database1.accdb', a
 Vale per tale database la stessa indicazione già fatta per la cartella 'dist', ovvero è conveniente posizionare questo file dove non può essere accidentalmente spostato o modificato (può essere utile creare quindi un collegamento per raggiungerlo più facilmente)
 
 ![possibile_installazione](https://user-images.githubusercontent.com/48367624/170239810-f7bcb4c0-e9b4-4ed7-9a7a-9252ca1c92bd.PNG)
-*possibile installazione dove il database e la cartella 'dist' sono copiati nei Documenti dell'utente, mentre un collegamento per il programma è posizionato nel Desktop*
+*possibile installazione dove il database e la cartella 'dist' sono copiati nei Documenti dell'utente, mentre un collegamento all'eseguibile è posizionato nel Desktop*
 
-Per completare l'installazione è necessario editare il file 'default_parameters.ini' che è presente in 'dist -> Trasferimento 4.0', tale file infatti 8 parametri (tutti modificabili anche run-time) che regolano il funzionamento di tutto il programma e sono divisi in tre sezioni: SQL_Server, Access e scheduler.
+Per completare l'installazione è necessario editare il file 'default_parameters.ini' che è presente in 'dist -> Trasferimento 4.0', tale file contiene infatti 8 parametri (tutti modificabili anche run-time) che regolano il funzionamento di tutto il programma e sono divisi in tre sezioni:
+1. SQL_Server
+2. Access
+3. scheduler
 
 Nella prima sezione troviamo i parametri per la connessione al server SQL:
 * default_server_IP       : indirizzo IP del server SQL
@@ -60,7 +63,7 @@ Per ottenere quindi tali informazione, e assicurarsi contestualmente della corre
 ![SQL_server_configurazione](https://user-images.githubusercontent.com/48367624/170247714-76d69fd0-0214-4a15-a31a-dd1a93390150.PNG)
 *esempio di configurazione corretta del server SQL*
 
-Impostare infine l'orario a cui si vuole avviare il trasferimento automatica giornaliero tramite gli ultimi due parametri 'default_trigger_hour' e 'default_trigger_minutes', oltre al tempo di attesa per la ripetizione della procedura in caso di fallimento tramite 'default_interval_minutes'.
+Va impostato infine l'orario a cui si vuole avviare il trasferimento automatica giornaliero tramite gli ultimi due parametri 'default_trigger_hour' e 'default_trigger_minutes', oltre al tempo di attesa per la ripetizione della procedura in caso di fallimento tramite 'default_interval_minutes'.
 
 Ecco come si presenta il file INI inizialmente:
 ~~~
@@ -80,11 +83,9 @@ default_database_path = C:/Users/Andrea/Documents/Database1.accdb
 default_interval_minutes = 1
 default_trigger_hour = 16
 default_trigger_minutes = 15
-
 ~~~
 
 Come sarà meglio chiarito nelle seguenti sezioni, questi parametri sono le impostazioni di default che il programma carica al suo avvio, leggendo il file 'default_parameters.ini', e che possono essere cambiati in ogni momento a run-time tramite l'apposita sezione della GUI.
-Si noti che, a differenza della loro modifica tramite interfaccia grafica, l'editing del file INI non è in alcun modo soggetto a controlli relativi ad eventuali di formato, e bisogna porre quindi particolare attenzione durante la sua modifica.
-Normalmente comunque si rende necessario modificare questo file di configurazione solo una volta in fase di installazione.
 
-END
+Si noti che, a differenza della modifica tramite interfaccia grafica, l'editing del file INI non è in alcun modo soggetto a controlli relativi ad eventuali errori di formato, e bisogna porre quindi particolare attenzione durante la sua modifica.
+Normalmente comunque si rende necessario modificare questo file di configurazione solo una volta in fase di installazione.

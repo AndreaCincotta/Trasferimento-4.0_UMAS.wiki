@@ -8,5 +8,5 @@ Questo software utilizza i seguenti driver ODBC a 32 bit di Windows:
 
 I driver presenti nel sistema possono essere visionati in dettaglio tramite il pannello di controllo andando su 'Pannello di controllo -> Sistema e sicurezza -> Strumenti di amministrazione -> ODBC Data Sources (32-bit)'
 
-![driver_ODBC_esempio](https://user-images.githubusercontent.com/48367624/170220462-4a321f7f-019c-4d15-a61b-cc9d5140d2e2.PNG¦alt=hfdr)
+![driver_ODBC_esempio](https://user-images.githubusercontent.com/48367624/170220462-4a321f7f-019c-4d15-a61b-cc9d5140d2e2.PNG|alt=hfdr)
 

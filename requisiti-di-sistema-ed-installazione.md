@@ -66,6 +66,6 @@ ILIHNGF
 
 Come sarà dettagliatamente chiarito nelle seguenti sezioni, tali parametri sono le impostazioni di default che il programma carica al suo avvio, leggendo il file 'default_parameters.ini', e che possono essere cambiati in ogni momento a run-time tramite l'apposita sezione della GUI.
 Si noti che, a differenza della loro modifica tramite interfaccia grafica, l'editing del file INI non è in alcun modo soggetto a controlli relativi ad eventuali di formato, e bisogna porre quindi particolare attenzione durante la sua modifica.
-Nel utilizzo tipico di questo programma, si rende necessario modificare questo file di configurazione solo una volta in fase di installazione, in quanto ulteriori modifiche servono solo nel caso in cui cambi 
+Normalmente comunque si rende necessario modificare questo file di configurazione solo una volta in fase di installazione.
 
 end

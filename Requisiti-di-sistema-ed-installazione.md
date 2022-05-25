@@ -21,7 +21,7 @@ Non è necessario nessun altro software per eseguire correttamente il programma.
 
 ### Installazione
 
-La cartella `dist` contiene la cartella `Trasferimento 4.0`, la quale contiene a sua volta l'eseguibile vero e proprio, chiamato `Trasferimento 4.0.exe`, oltre ad una serie di altre cartelle e file di diversa natura necessari al suo corretto funzionamento. Nessuno di questi file deve essere alterato in alcun modo, con l'unica eccezione del file di configurazione denominato `defualt_parameters.ini`, il cui compito verrà descritto nel dettaglio in seguito.
+La cartella `dist` contiene la cartella `Trasferimento 4.0`, la quale contiene a sua volta l'eseguibile vero e proprio, chiamato `Trasferimento 4.0.exe`, oltre ad una serie di altre cartelle e file di diversa natura necessari al suo corretto funzionamento. Nessuno di questi file deve essere alterato in alcun modo, con l'unica eccezione del file di configurazione denominato `default_parameters.ini`, il cui compito verrà descritto nel dettaglio in seguito.
 
 Per tale ragione si consiglia caldamente di posizionare la cartella `dist` in un posto "sicuro", ovvero dove si ritiene sia più difficile che venga spostata o modificata accidentalmente, e di creare da subito un collegamento all'eseguibile `Trasferimento 4.0.exe` posizionandolo quindi nel desktop o dove si desidera.
 In questo modo è possibile avviare in sicurezza l'applicazione. Per quanto riguarda il database Access su cui il programma scriverà di volta in volta i dati di processo, questo deve essere un file ACCDB avente tre tabelle:

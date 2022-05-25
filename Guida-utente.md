@@ -122,6 +122,3 @@ Una volta fatto, l'applicazione può essere nuovamente mostrata un semplice clic
 *mostra o chiudi il programma una volta che questo è nell'area delle notifiche*
 
 I tasti per minimizzare (-) oppure ingrandire (□) sono invece sempre funzionanti come al solito.
-
-
-END

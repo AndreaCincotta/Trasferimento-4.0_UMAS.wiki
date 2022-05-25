@@ -29,4 +29,4 @@ In questo modo è possibile avviare in sicurezza l'applicazione. Per quanto rigu
 2. Cycle
 3. DateProcessed
 
-Le prime due conterranno i dati di processo di interesse ed avranno dunque sostanzialmente la stessa identica struttura delle omonime tabelle in SQL; la terza invece serve a tenere traccia di quali giorni sono già stati processati. La procedura di trasferimento è descritta in dettaglio 
+Le prime due conterranno i dati di processo di interesse ed avranno dunque sostanzialmente la stessa identica struttura delle omonime tabelle in SQL; la terza invece serve a tenere traccia di quali giorni sono già stati processati. La procedura di trasferimento è descritta in dettaglio nella sezione [Descrizione logica](descrizione-logica).

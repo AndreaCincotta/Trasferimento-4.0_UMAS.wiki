@@ -1,6 +1,6 @@
 ### Requisiti di sistema
 
-Trasferimento 4.0 è un eseguibile a 32 bit sviluppato e testato per Windows 10. Il suo utilizzo su versioni differenti di Windows, sebbene tecnicamente possibile senza il bisogno di particolari modifiche, non è stato verificato.
+'Trasferimento 4.0' è un eseguibile a 32 bit sviluppato e testato per Windows 10. Il suo utilizzo su versioni differenti di Windows, sebbene tecnicamente possibile senza il bisogno di particolari modifiche, non è stato verificato.
 
 Questo software utilizza i seguenti driver ODBC a 32 bit di Windows per interfacciarsi con il server SQL ed Access:
 * SQL Server
@@ -15,3 +15,18 @@ Nel caso in cui il driver per Access dovesse mancare sarà necessario procedere 
 Assicurarsi di scaricare la versione a 32 bit, ovvero il file 'AccessDatabaseEngine.exe'
 
 Per quanto riguarda il driver per SQL denominato 'SQL Server' non è necessario fare nulla in quanto questo è parte integrante del sistema operativo. Si tratta del driver più vecchio della sua categoria ma è perfettamente in grado di interfacciarsi con Microsoft SQL Server 2008 R2, che è il software usato da DMG per l'acquisizione e storicizzazione dei dati di processo.
+
+Non è necessario nessun altro software per eseguire correttamente il programma.
+
+
+### Installazione
+
+La cartella 'dist' contiene la cartella 'Trasferimento 4.0', la quale contiene a sua volta l'eseguibile vero e proprio oltre ad una serie di altre cartelle e file di diversa natura necessari al suo corretto funzionamento. Nessuna di questi file deve essere alterato in alcun modo, con l'unica eccezione del file di configurazione denominato 'defualt_parameters.ini', del quale verrà descritto nel dettaglio il compito in seguito.
+
+Per tale ragione è fortemente consigliato di posizione la cartella 'dist' in un posto "sicuro", ovvero dove si ritiene sia più difficile che venga spostata o modificata accidentalmente, e di creare da subito un collegamento all'eseguibile 'Trasferimento 4.0.exe' e di posizionarlo quindi nel desktop o dove si desidera.
+In questo modo è possibile avviare in sicurezza l'applicazione. Per quanto riguarda il database Access su cui il programma scriverà di volta in volta i dati di processo, questo deve essere un file ACCDB avente tre tabelle:
+1. Alarm
+2. Cycle
+3. DateProcessed
+
+Le prime due conterranno i dati di processo di interesse ed avranno dunque sostanzialmente la stessa identica struttura delle omonime tabelle in SQL; la terza invece serve a tenere traccia di quali giorni sono già stati processati. La procedura di trasferimento è descritta in dettaglio 

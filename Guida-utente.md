@@ -72,5 +72,22 @@ Per ogni riquadro sono riportate le impostazioni correnti con accanto a delle ca
 ![GUI_configurazione_conferma_scheduler](https://user-images.githubusercontent.com/48367624/170294352-b1de3493-a4f8-463e-90a0-dcff7d7d1f4f.PNG)
 *a seguito del click sul pulsante di conferma viene visualizzata un'ulteriore finestra di conferma, ciò è valido per tutte e tre le sezioni*
 
+L'applicazione effettua dei controlli di base sui valori immessi ed impedisce la loro immissione se non sono validi.
+In particolare viene controllato che:
+* l'indirizzo IP del server SQL sia in formato valido IPV4
+* la porta del server SQL sia un numero positivo
+* il nome utente non sia una stringa vuota
+* la password non sia una stringa vuota
+* il path del database Access non sia una stringa vuota
+* il timer per la ripetizione automatica sia un numero positivo
+* l'ora sia compresa tra 00 e 23 (è possibile omettere gli zeri)
+* i minuti siano compresi tra 00 e 59 (è possibile omettere gli zeri)
+
+Ovviamente questi servono solo ad evitare errori palesi, non c'è nessuna garanzia che ad esempio l'indirizzo IP corrisponda realmente a quello della macchina, o che la porta o la password siano corrette, è quindi consigliato, ogni volta che si cambiano le impostazioni relative al server SQL o ad Access, di verificare che tutto funzioni eseguendo ad esempio un recupero manuale.
+
+![GUI_configurazione_scegli_accdb](https://user-images.githubusercontent.com/48367624/170299055-755b9648-1bf1-491d-86aa-e05f04132afa.PNG)
+*finestra per la scelta del file ACCDB*
+
+Per quanto riguarda la scelta del database Access, non serve scrivere il nuovo path assoluto ma si può scegliere tramite un'apposita finestra di selezione file che si apre cliccando sul tasto 'scegli file'. Una volta scelto il file ACCDB e aver cliccato apri il suo path apparirà in accanto alla casella 'nuovo database Access', per confermare bisogna infine premere il tasto 'conferma nuovo file' e quinsi 'Sì' nella finestra di conferma. 
 
 END

@@ -41,6 +41,7 @@ Nel caso si riscontrino problemi, che vengono riportati in prima battuta nel pan
 ### Un possibile problema noto
 
 È possibile incappare nell'errore del tipo:
+
 `[Microsoft][ODBC Microsoft Access Driver]General error Unable to open registry key Temporary (volatile)`
 
 che è dovuto generalmente dalla mancanza di un appropriato permesso per una chiave nel registro di sistema. La soluzione è semplice ed è visionabile, con la relativa spiegazione, ai seguenti link:

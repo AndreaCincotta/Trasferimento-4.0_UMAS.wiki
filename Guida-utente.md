@@ -40,7 +40,7 @@ Per quanto riguarda invece il trasferimento automatico, sono presenti due soli p
 ![GUI_procedura_auto_avviata](https://user-images.githubusercontent.com/48367624/170280520-08b95092-a6d3-4881-99a9-6a8c541087b7.PNG)
 *primo avvio della procedura automatica*
 
-Sulla destra sono riportati il numero delle giornata per le quali la procedura è fallita e la loro lista (se esistono). Durante il normale funzionamento non dovrebbe mai accadere di avere procedure in coda (e quindi tentativi di migrazione dei dati falliti) e la loro causa va cercata mediante il file di log per capire quale sia il problema ad esempio server irraggiungibile, percorso file errato, ecc.).
+Sulla destra sono riportati il numero delle giornate per le quali la procedura è fallita e la loro lista (se esistono). Durante il normale funzionamento non dovrebbe mai accadere di avere procedure in coda (e quindi tentativi di migrazione dei dati falliti) e la loro causa va cercata mediante il file di log per capire quale sia il problema ad esempio server irraggiungibile, percorso file errato, ecc.).
 
 ![GUI_procedura_auto_fallita](https://user-images.githubusercontent.com/48367624/170285610-cdd98f1e-cb25-4ad7-b4b3-0f544693d30c.PNG)
 *esempio schermata di errore in caso di fallimento*

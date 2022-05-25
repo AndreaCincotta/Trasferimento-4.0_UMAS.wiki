@@ -62,6 +62,7 @@ Per ottenere quindi tali informazione, e assicurarsi contestualmente della corre
 
 Impostare infine l'orario a cui si vuole avviare il trasferimento automatica giornaliero tramite gli ultimi due parametri 'default_trigger_hour' e 'default_trigger_minutes', oltre al tempo di attesa per la ripetizione della procedura in caso di fallimento tramite 'default_interval_minutes'.
 
+Ecco come si presenta il file INI inizialmente:
 ~~~
 [SQL_Server]
 # SQL Server parameters for the connection
@@ -82,7 +83,7 @@ default_trigger_minutes = 15
 
 ~~~
 
-Come sarà dettagliatamente chiarito nelle seguenti sezioni, tali parametri sono le impostazioni di default che il programma carica al suo avvio, leggendo il file 'default_parameters.ini', e che possono essere cambiati in ogni momento a run-time tramite l'apposita sezione della GUI.
+Come sarà meglio chiarito nelle seguenti sezioni, questi parametri sono le impostazioni di default che il programma carica al suo avvio, leggendo il file 'default_parameters.ini', e che possono essere cambiati in ogni momento a run-time tramite l'apposita sezione della GUI.
 Si noti che, a differenza della loro modifica tramite interfaccia grafica, l'editing del file INI non è in alcun modo soggetto a controlli relativi ad eventuali di formato, e bisogna porre quindi particolare attenzione durante la sua modifica.
 Normalmente comunque si rende necessario modificare questo file di configurazione solo una volta in fase di installazione.
 

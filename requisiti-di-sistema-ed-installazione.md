@@ -37,4 +37,27 @@ Vale per tale database la stessa indicazione già fatta per la cartella 'dist', 
 ![possibile_installazione](https://user-images.githubusercontent.com/48367624/170239810-f7bcb4c0-e9b4-4ed7-9a7a-9252ca1c92bd.PNG)
 *possibile installazione dove il database e la cartella 'dist' sono copiati nei Documenti dell'utente, mentre un collegamento per il programma è posizionato nel Desktop*
 
+Per completare l'installazione è necessario editare il file 'default_parameters.ini' che è presente in 'dist -> Trasferimento 4.0', tale file infatti 8 parametri (tutti modificabili anche run-time) che regolano il funzionamento di tutto il programma e sono divisi in tre sezioni: SQL_Server, Access e scheduler.
+
+Nella prima sezione troviamo i parametri per la connessione al server SQL:
+* default_server_IP       : indirizzo IP del server SQL
+* default_server_port     : porta del server SQL
+* default_UID             : nome account di accesso del server SQL
+* default_PWD             : password di accesso del server SQL
+
+Nella seconda sezione troviamo i parametri per la connessione al database Access (locale):
+* default_database_path   : path assoluto del database ACCDB
+
+Nell'ultima sezione troviamo i parametri dello scheduler, che saranno discussi nel dettaglio nella prossima sezione:
+* default_interval_minutes: minuti che intercorrono tra due esecuzioni consecutive di una procedura giornaliera in caso di fallimento di quest'ultima
+* default_trigger_hour    : ora in cui è programmata la procedura giornaliera (00-23)
+* default_trigger_minutes : minuto in cui è programmata la procedura giornaliera (00-59)
+
+L'individuazione del path assoluto del file ACCDB, una volta che questo è stato rinominato e spostato nella locazione voluta, è immediata; per quanto concerne al server SQL è invece necessario conoscere l'IP della relativa macchina (che deve ovviamente essere impostato come statico) e le credenziali di accesso SQL, nonché la porta impostata per la comunicazione TCP/IP.
+
+Per ottenere quindi tali informazione, e assicurarsi contestualmente della corretta configurazione del protocollo TCP/IP lato server SQL, è sufficiente aprire l'applicativo 'Sql Server Configuration Manager' sulla relativa macchina, navigare in 'Configurazione di rete SQL Server -> Protocolli per SQLEXPRESS' e verificare che il protocollo TCP/IP sia abilitato e che la porta sia impostata su 1433 (porta di default per SQL Server).
+
+![SQL_server_configurazione](https://user-images.githubusercontent.com/48367624/170247714-76d69fd0-0214-4a15-a31a-dd1a93390150.PNG)
+*esempio di configurazione corretta del server SQL*
+
 end

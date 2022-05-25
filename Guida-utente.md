@@ -40,7 +40,23 @@ Per quanto riguarda invece il trasferimento automatico, sono presenti due soli p
 ![GUI_procedura_auto_avviata](https://user-images.githubusercontent.com/48367624/170280520-08b95092-a6d3-4881-99a9-6a8c541087b7.PNG)
 *primo avvio della procedura automatica*
 
+Sulla destra sono riportati il numero delle giornata per le quali la procedura è fallita e la loro lista (se esistono). Durante il normale funzionamento non dovrebbe mai accadere di avere procedure in coda (e quindi tentativi di migrazione dei dati falliti) e la loro causa va cercata mediante il file di log per capire quale sia il problema 9ad esempio server irraggiungibile, percorso file errato, ecc.).
+
+![GUI_procedura_auto_fallita](https://user-images.githubusercontent.com/48367624/170285610-cdd98f1e-cb25-4ad7-b4b3-0f544693d30c.PNG)
+*esempio schermata di errore in caso di fallimento*
+
+Come spiegato nella [precedente sezione](Descrizione-logica), la procedura verrà ritentata in automatico fin quando non avrà successo con un tempo di attesa tra i vari tentativi pari a quello specificato nelle impostazioni dello scheduler. Inoltre si specifica il programma continua a riprovare la procedura per le giornate per cui questa è fallita anche quando lo scheduler è fermo, ovvero a seguito della pressione del tasto rosso 'STOP'.
+
+Il tasto di stop infatti impedisce solamente di iniziare nuove procedure dal momento in cui è premuto, ma quelle eventualmente già presenti in coda verranno comunque riprovate fin tanto che il programma è in esecuzione.
+
+Infine, è importante precisare che quando vengono cambiate le impostazioni dello scheduler (nella scheda 'Configurazione' meglio descritta in seguito) è necessario un "riavvio" dello scheduler affinché queste abbiano realmente effetto, ovvero serve premere nuovamente il tasto 'START' o 'STOP' perché lo scheduler si aggiorni effettivamente. Per riavvio non si intende quindi che bisogna per forza fermare ed avviare lo scheduler, basta premere uno qualsiasi dei due tasti a prescindere dal fatto che in quel momento sia avviato o meno (chiaramente se si intende non fermarlo si premerà 'START' anche con lo scheduler già avviata, e si potrà subito notare che l'orario per l'attività pianificata sarà aggiornato).
+
+![GUI_procedura_auto_stop_nuovo_orario](https://user-images.githubusercontent.com/48367624/170289064-62457203-3f28-4c23-933c-707e3a4af8c3.PNG)
+*in questo caso l'orario è stato cambiato dalle 16:15 dell'immagine precedente alle 17:30, una volta fermato lo scheduler si può notare come il nuovo orario venga mostrato*
 
 
+
+
+END
 
 END

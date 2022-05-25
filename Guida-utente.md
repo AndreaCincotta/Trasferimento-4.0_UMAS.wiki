@@ -83,7 +83,7 @@ In particolare viene controllato che:
 * l'ora sia compresa tra 00 e 23 (è possibile omettere gli zeri)
 * i minuti siano compresi tra 00 e 59 (è possibile omettere gli zeri)
 
-Ovviamente questi servono solo ad evitare errori palesi, non c'è nessuna garanzia che ad esempio l'indirizzo IP corrisponda realmente a quello della macchina, o che la porta o la password siano corrette, è quindi consigliato, ogni volta che si cambiano le impostazioni relative al server SQL o ad Access, di verificare che tutto funzioni eseguendo ad esempio un recupero manuale.
+Ovviamente questi controlli servono solo ad evitare errori palesi, non c'è nessuna garanzia che ad esempio l'indirizzo IP corrisponda realmente a quello della macchina, o che la porta o la password siano corrette, è quindi consigliato, ogni volta che si cambiano le impostazioni relative al server SQL o ad Access, di verificare che tutto funzioni eseguendo ad esempio un recupero manuale.
 
 ![GUI_configurazione_scegli_accdb](https://user-images.githubusercontent.com/48367624/170299055-755b9648-1bf1-491d-86aa-e05f04132afa.PNG)
 *finestra per la scelta del file ACCDB*

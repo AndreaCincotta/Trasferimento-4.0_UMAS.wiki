@@ -30,5 +30,11 @@ In questo modo è possibile avviare in sicurezza l'applicazione. Per quanto rigu
 3. DateProcessed
 
 Le prime due conterranno i dati di processo di interesse ed avranno dunque sostanzialmente la stessa identica struttura delle omonime tabelle in SQL; la terza invece serve a tenere traccia di quali giorni sono già stati processati. La procedura di trasferimento è descritta in dettaglio nella sezione [descrizione logica](descrizione-logica).
+
 Il template vuoto del file Access da utilizzare, denominato 'Database1.accdb', andrà quindi copiato (e possibilmente rinominato con un nome più descrittivo) dove si desidera e costituirà dunque il database target a cui il programma punta per trasferire i dati in automatico con cadenza giornaliera.
-Vale per tale database la stessa indicazione già fatta per la cartella 'dist', ovvero è conveniente posizionare questo file dove non può essere accidentalmente spostato o modificato (può essere utile creare quindi un collegamento per raggiungerlo più facilmente).
+Vale per tale database la stessa indicazione già fatta per la cartella 'dist', ovvero è conveniente posizionare questo file dove non può essere accidentalmente spostato o modificato (può essere utile creare quindi un collegamento per raggiungerlo più facilmente)
+
+![possibile_installazione](https://user-images.githubusercontent.com/48367624/170239810-f7bcb4c0-e9b4-4ed7-9a7a-9252ca1c92bd.PNG)
+*possibile installazione dove il database e la cartella 'dist' sono copiati nei Documenti dell'utente, mentre un collegamento per il programma è posizionato nel Desktop*
+
+end

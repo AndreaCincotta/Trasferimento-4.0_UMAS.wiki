@@ -31,7 +31,10 @@ In questo modo è possibile avviare in sicurezza l'applicazione. Per quanto rigu
 
 Le prime due conterranno i dati di processo di interesse ed avranno dunque sostanzialmente la stessa identica struttura delle omonime tabelle in SQL; la terza invece serve a tenere traccia di quali giorni sono già stati processati. La procedura di trasferimento è descritta in dettaglio nella sezione [descrizione logica](Descrizione-logica).
 
-Il template vuoto del file Access da utilizzare, denominato `Database1.accdb`, andrà quindi copiato (e possibilmente rinominato con un nome più descrittivo) dove si desidera e costituirà dunque il database target a cui il programma punta per trasferire i dati in automatico con cadenza giornaliera.
+Il file denominato `Database1.accdb` funge da template per quanto riguarda il database di Access, naturalmente non è necessario che venga usata una copia di questo file (che non contiene alcun dato), ma è sufficiente che queste tre tabelle siano presenti con la stessa identica struttura nel file ACCDB che si intende usare per la migrazione dei dati.
+Se lo si desidera, si può quindi semplicemente aggiungere tali tabelle in un database preesistente, che può continuare ad essere usato esattamente come prima e che verrà adesso impiegato anche per la migrazione automatica.
+
+Nell'esempio riportato di seguito si è scelto di creare il database da zero, il file denominato `Database1.accdb` andrà quindi copiato (e possibilmente rinominato con un nome più descrittivo) dove si desidera e costituirà dunque il database target a cui il programma punta per trasferire i dati in automatico con cadenza giornaliera.
 Vale per tale database la stessa indicazione già fatta per la cartella `dist`, ovvero è conveniente posizionare questo file dove non può essere accidentalmente spostato o modificato (può essere utile creare quindi un collegamento per raggiungerlo più facilmente)
 
 ![possibile_installazione](https://user-images.githubusercontent.com/48367624/170239810-f7bcb4c0-e9b4-4ed7-9a7a-9252ca1c92bd.PNG)

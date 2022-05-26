@@ -67,13 +67,17 @@ _schema della tabella `Alarm`_
 
 Il database Access avrà quindi (almeno) due tabelle con la medesima struttura, più una terza denominata `DateProcessed` che servirà a tenere traccia dei giorni per cui la procedura è stata eseguita con successo. Come verrà chiarito più avanti, tale tabella è di fondamentale importanza per assicurarsi che la migrazione venga finalizzata anche in presenza di errori e situazioni anomale.
 
-OTHER..
+Questa tabella consente inoltre di fare ulteriori analisi sui dati raccolti, in quanto per ogni giornata processata riporta anche il numero di record trasferiti per entrambe le tabelle.
+
 Nome campo | Tipo dati | Descrizione (facoltativa)
 -- | -- | --
 ID | Numerazione automatica | 
 Data | Data/ora | 
 DataAggiunta | Data/ora | 
+NumeroRecordCycle | Numerico | 
+NumeroRecordAlarm | Numerico | 
 
+_visualizzazione struttura Access della tabella `DateProcessed`_
 
 La migrazione automatica dei dati verrà eseguita con cadenza giornaliera, ovvero lo scheduler del programma avvia ogni giorno, ad un orario stabilito dall'utente, la procedura per il trasferimento dei dati delle due tabelle relativi all'intera giornata precedente. Il seguente diagramma di flusso schematizza i passaggi di questa procedura:
 

@@ -15,8 +15,6 @@ xmlns="http://www.w3.org/TR/REC-html40">
 
 <body link="#0563C1" vlink="#954F72">
 
-
-
 TABLE_CATALOG | TABLE_SCHEMA | TABLE_NAME | COLUMN_NAME | ORDINAL_POSITION | COLUMN_DEFAULT | IS_NULLABLE | DATA_TYPE | CHARACTER_MAXIMUM_LENGTH | CHARACTER_OCTET_LENGTH | NUMERIC_PRECISION | NUMERIC_PRECISION_RADIX | NUMERIC_SCALE | DATETIME_PRECISION | CHARACTER_SET_CATALOG | CHARACTER_SET_SCHEMA | CHARACTER_SET_NAME | COLLATION_CATALOG | COLLATION_SCHEMA | COLLATION_NAME | DOMAIN_CATALOG | DOMAIN_SCHEMA | DOMAIN_NAME
 -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | --
 DMG_MORI_Messenger_V2 | dbo | Cycle | Id | 1 | NULL | NO | bigint | NULL | NULL | 19 | 10 | 0 | NULL | NULL | NULL | NULL | NULL | NULL | NULL | NULL | NULL | NULL
@@ -30,11 +28,9 @@ DMG_MORI_Messenger_V2 | dbo | Cycle | WorkCount | 8 | NULL | YES | int | NULL | 
 DMG_MORI_Messenger_V2 | dbo | Cycle | StartTimeUtc | 9 | NULL | YES | datetime2 | NULL | NULL | NULL | NULL | NULL | 7 | NULL | NULL | NULL | NULL | NULL | NULL | NULL | NULL | NULL
 DMG_MORI_Messenger_V2 | dbo | Cycle | StopTimeUtc | 10 | NULL | YES | datetime2 | NULL | NULL | NULL | NULL | NULL | 7 | NULL | NULL | NULL | NULL | NULL | NULL | NULL | NULL | NULL
 
-
-
 </body>
 
 </html>
-
+_schema della tabella 'Cycle'_
 
 END

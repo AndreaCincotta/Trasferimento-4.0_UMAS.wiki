@@ -85,7 +85,7 @@ Naturalmente è possibile avere qualsiasi altra tabella, maschera o altro elemen
 
 ### Procedura giornaliera e recupero manuale
 
-La migrazione automatica dei dati verrà eseguita con cadenza giornaliera, ovvero lo scheduler del programma avvia ogni giorno, ad un orario stabilito dall'utente, la procedura per il trasferimento dei dati delle due tabelle relativi all'intera giornata precedente. Il seguente diagramma di flusso schematizza i passaggi di questa procedura:
+La migrazione automatica dei dati verrà eseguita con cadenza giornaliera, ovvero lo scheduler del programma avvia ogni giorno, ad un orario stabilito dall'utente (l'orario di default è definito dai parametri `default_trigger_hour` e `default_trigger_minutes` del file INI di configurazione menzionato nella [precedente sezione](Requisiti-di-sistema-ed-installazione)), la procedura per il trasferimento dei dati delle due tabelle relativi all'intera giornata precedente. Il seguente diagramma di flusso schematizza i passaggi di questa procedura:
 
 ![procedure_flowchart_PNG](https://user-images.githubusercontent.com/48367624/170472330-ca94a47e-2627-416d-b9f8-4e367fa19afa.png)
 

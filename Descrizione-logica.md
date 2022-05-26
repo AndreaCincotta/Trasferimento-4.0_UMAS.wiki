@@ -67,7 +67,7 @@ _schema della tabella `Alarm`_
 
 Il database Access avrà quindi (almeno) due tabelle con la medesima struttura, più una terza denominata `DateProcessed` che servirà a tenere traccia dei giorni per cui la procedura è stata eseguita con successo. Come verrà chiarito più avanti, tale tabella è di fondamentale importanza per assicurarsi che la migrazione venga finalizzata anche in presenza di errori e situazioni anomale.
 
-Questa tabella consente inoltre di fare ulteriori analisi sui dati raccolti, in quanto per ogni giornata processata riporta anche il numero di record trasferiti per entrambe le tabelle.
+Questa tabella consente inoltre di fare ulteriori analisi sui dati raccolti, in quanto per ogni giornata processata riporta anche il numero di record trasferiti per entrambe le tabelle (campi `NumeroRecordCycle` e `NumeroRecordAlarm`), oltre alla data e all'ora in cui la procedura è stata effettivamente eseguita (campo `DataAggiunta`).
 
 Nome campo | Tipo dati | Descrizione (facoltativa)
 -- | -- | --

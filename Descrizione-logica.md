@@ -6,7 +6,7 @@ In questa sezione è descritta in modo sintetica la logica del programma svilupp
 
 *semplice schema di come il programma interagisce con i due database*
 
-I dati di processo della macchina DMG sono continuamente acquisiti da un PC nella rete locale dell'azienda, in quale li inserisce in un database SQL apposito. Tale PC è quindi un server SQL a cui il programma può eseguire query tramite il protocollo TCP/IP per recuperare i dati interesse.
+I dati di processo della macchina DMG sono continuamente acquisiti da un PC nella rete locale dell'azienda, in quale li inserisce in un database SQL apposito. Tale PC è quindi un server SQL a cui il programma può eseguire query tramite il protocollo TCP/IP per recuperare i dati di interesse.
 
 Si è stabilito che i dati da trasferire sono quelli contenuti nelle tabelle `Cycle` e `Alarm`, i cui schemi sono riportati a seguire.
 

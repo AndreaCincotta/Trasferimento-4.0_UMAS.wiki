@@ -65,6 +65,16 @@ DMG_MORI_Messenger_V2 | dbo | Alarm | TimeUtc | 9 | NULL | YES | datetime2 | NUL
 _schema della tabella `Alarm`_
 
 
+Il database Access avrà quindi (almeno) due tabelle con la medesima struttura, più una terza denominata `DateProcessed` che servirà a tenere traccia dei giorni per cui la procedura è stata eseguita con successo. Come verrà chiarito più avanti, tale tabella è di fondamentale importanza per assicurarsi che la migrazione venga finalizzata anche in presenza di errori e situazioni anomale.
+
+OTHER..
+Nome campo | Tipo dati | Descrizione (facoltativa)
+-- | -- | --
+ID | Numerazione automatica | 
+Data | Data/ora | 
+DataAggiunta | Data/ora | 
+
+
 La migrazione automatica dei dati verrà eseguita con cadenza giornaliera, ovvero lo scheduler del programma avvia ogni giorno, ad un orario stabilito dall'utente, la procedura per il trasferimento dei dati delle due tabelle relativi all'intera giornata precedente. Il seguente diagramma di flusso schematizza i passaggi di questa procedura:
 
 ![procedure_flowchart_PNG](https://user-images.githubusercontent.com/48367624/170472330-ca94a47e-2627-416d-b9f8-4e367fa19afa.png)

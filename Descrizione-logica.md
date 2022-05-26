@@ -8,7 +8,7 @@ In questa sezione è descritta in modo sintetica la logica del programma svilupp
 
 I dati di processo della macchina DMG sono continuamente acquisiti da un PC nella rete locale dell'azienda, in quale li inserisce in un database SQL apposito. Tale PC è quindi un server SQL a cui il programma può eseguire query tramite il protocollo TCP/IP per recuperare i dati interesse.
 
-Si è stabilito che i dati da trasferire
+Si è stabilito che i dati da trasferire sono quelli contenuti nelle tabelle `Cycle` e `Alarm`, i cui schemi sono riportati a seguire.
 
 <html xmlns:v="urn:schemas-microsoft-com:vml"
 xmlns:o="urn:schemas-microsoft-com:office:office"
@@ -34,7 +34,38 @@ DMG_MORI_Messenger_V2 | dbo | Cycle | StopTimeUtc | 10 | NULL | YES | datetime2 
 
 </html>
 
-_schema della tabella 'Cycle'_
+_schema della tabella `Cycle`_
+
+
+<html xmlns:v="urn:schemas-microsoft-com:vml"
+xmlns:o="urn:schemas-microsoft-com:office:office"
+xmlns:x="urn:schemas-microsoft-com:office:excel"
+xmlns="http://www.w3.org/TR/REC-html40">
+
+<body link="#0563C1" vlink="#954F72">
+
+
+
+TABLE_CATALOG | TABLE_SCHEMA | TABLE_NAME | COLUMN_NAME | ORDINAL_POSITION | COLUMN_DEFAULT | IS_NULLABLE | DATA_TYPE | CHARACTER_MAXIMUM_LENGTH | CHARACTER_OCTET_LENGTH | NUMERIC_PRECISION | NUMERIC_PRECISION_RADIX | NUMERIC_SCALE | DATETIME_PRECISION | CHARACTER_SET_CATALOG | CHARACTER_SET_SCHEMA | CHARACTER_SET_NAME | COLLATION_CATALOG | COLLATION_SCHEMA | COLLATION_NAME | DOMAIN_CATALOG | DOMAIN_SCHEMA | DOMAIN_NAME
+-- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | --
+DMG_MORI_Messenger_V2 | dbo | Alarm | AlarmId | 1 | NULL | NO | bigint | NULL | NULL | 19 | 10 | 0 | NULL | NULL | NULL | NULL | NULL | NULL | NULL | NULL | NULL | NULL
+DMG_MORI_Messenger_V2 | dbo | Alarm | MachineId | 2 | NULL | NO | int | NULL | NULL | 10 | 10 | 0 | NULL | NULL | NULL | NULL | NULL | NULL | NULL | NULL | NULL | NULL
+DMG_MORI_Messenger_V2 | dbo | Alarm | Time | 3 | NULL | NO | datetime2 | NULL | NULL | NULL | NULL | NULL | 7 | NULL | NULL | NULL | NULL | NULL | NULL | NULL | NULL | NULL
+DMG_MORI_Messenger_V2 | dbo | Alarm | AlarmNo | 4 | NULL | NO | nvarchar | 50 | 100 | NULL | NULL | NULL | NULL | NULL | NULL | UNICODE | NULL | NULL | SQL_Latin1_General_CP1_CI_AS | NULL | NULL | NULL
+DMG_MORI_Messenger_V2 | dbo | Alarm | AlarmContent | 5 | NULL | YES | nvarchar | 256 | 512 | NULL | NULL | NULL | NULL | NULL | NULL | UNICODE | NULL | NULL | SQL_Latin1_General_CP1_CI_AS | NULL | NULL | NULL
+DMG_MORI_Messenger_V2 | dbo | Alarm | ProgramNo | 6 | NULL | YES | nvarchar | 100 | 200 | NULL | NULL | NULL | NULL | NULL | NULL | UNICODE | NULL | NULL | SQL_Latin1_General_CP1_CI_AS | NULL | NULL | NULL
+DMG_MORI_Messenger_V2 | dbo | Alarm | ProgramSeq | 7 | NULL | YES | int | NULL | NULL | 10 | 10 | 0 | NULL | NULL | NULL | NULL | NULL | NULL | NULL | NULL | NULL | NULL
+DMG_MORI_Messenger_V2 | dbo | Alarm | ToolNo | 8 | NULL | YES | nvarchar | 20 | 40 | NULL | NULL | NULL | NULL | NULL | NULL | UNICODE | NULL | NULL | Latin1_General_CI_AS | NULL | NULL | NULL
+DMG_MORI_Messenger_V2 | dbo | Alarm | TimeUtc | 9 | NULL | YES | datetime2 | NULL | NULL | NULL | NULL | NULL | 7 | NULL | NULL | NULL | NULL | NULL | NULL | NULL | NULL | NULL
+
+</body>
+
+</html>
+
+_schema della tabella `Alarm`_
+
+
+La migrazione automatica dei dati verrà eseguita con cadenza giornaliera, ovvero lo scheduler del programma
 
 
 

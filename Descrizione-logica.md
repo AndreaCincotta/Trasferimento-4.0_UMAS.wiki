@@ -65,8 +65,11 @@ DMG_MORI_Messenger_V2 | dbo | Alarm | TimeUtc | 9 | NULL | YES | datetime2 | NUL
 _schema della tabella `Alarm`_
 
 
-La migrazione automatica dei dati verrà eseguita con cadenza giornaliera, ovvero lo scheduler del programma
+La migrazione automatica dei dati verrà eseguita con cadenza giornaliera, ovvero lo scheduler del programma avvia ogni giorno, ad un orario stabilito dall'utente, la procedura per il trasferimento dei dati delle due tabelle relativi all'intera giornata precedente. Il seguente diagramma di flusso schematizza i passaggi di questa procedura:
 
+![procedure_flowchart_PNG](https://user-images.githubusercontent.com/48367624/170472330-ca94a47e-2627-416d-b9f8-4e367fa19afa.png)
+
+*diagramma di flusso della procedura giornaliera*
 
 
 END

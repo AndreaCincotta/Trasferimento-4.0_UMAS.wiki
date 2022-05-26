@@ -8,6 +8,8 @@ In questa sezione è descritta in modo sintetica la logica del programma svilupp
 
 I dati di processo della macchina DMG sono continuamente acquisiti da un PC nella rete locale dell'azienda, in quale li inserisce in un database SQL apposito. Tale PC è quindi un server SQL a cui il programma può eseguire query tramite il protocollo TCP/IP per recuperare i dati interesse.
 
+Si è stabilito che i dati da trasferire
+
 <html xmlns:v="urn:schemas-microsoft-com:vml"
 xmlns:o="urn:schemas-microsoft-com:office:office"
 xmlns:x="urn:schemas-microsoft-com:office:excel"
@@ -31,6 +33,6 @@ DMG_MORI_Messenger_V2 | dbo | Cycle | StopTimeUtc | 10 | NULL | YES | datetime2 
 </body>
 
 </html>
-_schema della tabella 'Cycle'_
+*schema della tabella 'Cycle'*
 
 END

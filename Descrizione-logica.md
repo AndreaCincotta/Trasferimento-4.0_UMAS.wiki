@@ -99,7 +99,7 @@ Dunque, per come è strutturato il codice, il programma è resistente a qualunqu
 
 *macchina a stati finiti che mostra la logica del programma in merito ad eventuali fallimenti della procedura*
 
-Naturalmente è compito dell'utente verificare periodicamente che l'esecuzione del programma continui come previsto e ad attuare le opportune misure correttive se necessario. L'interfaccia grafica, discussa nello specifico nella [sezione successiva](Guida-utente), segnala infatti ogni anomalia riscontrata, mentre un report dettaglio dell'attività dell'applicazione è reperibile tramite un apposito file di log (vedi [troubleshooting](Troubleshooting)).
+Naturalmente è compito dell'utente verificare periodicamente che l'esecuzione del programma continui come previsto ed attuare le opportune misure correttive se necessario. L'interfaccia grafica, discussa nello specifico nella [sezione successiva](Guida-utente), segnala infatti ogni anomalia riscontrata, mentre un report dettaglio dell'attività dell'applicazione è reperibile tramite un apposito file di log (vedi [troubleshooting](Troubleshooting)).
 
 Un'altra feature importante del programma è la possibilità di recuperare "manualmente" i dati relativi ad un intervallo di date arbitrario; di fatti la procedura automatica si occuperà della migrazione dei dati raccolti a partire dal giorno in cui il programma è avviato, mentre se si vuole importare su Access anche dati più vecchi (relativi a quando il programma non c'era ancora o per lo meno non era in funzione) è possibile farlo dall'interfaccia grafica specificando le date di inizio e fine per il recupero.
 

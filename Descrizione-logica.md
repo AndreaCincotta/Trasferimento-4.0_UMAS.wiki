@@ -79,7 +79,7 @@ NumeroRecordAlarm | Numerico |
 
 _visualizzazione struttura Access della tabella `DateProcessed`_
 
-Naturalmente è possibile avere qualsiasi altra tabella, maschera o altro elemento disponibile su Access nel file ACCDB scelto come database Access, l'importante è che siano presenti le tre tabelle prima citate. Il file `Database1.accdb` è un modello che contiene le tabelle usate dal programma, ovviamente inizialmente vuote, e che può essere quindi usato come nuovo database o per adattare uno esistente.
+Naturalmente è possibile avere qualsiasi altra tabella, maschera o altro elemento disponibile su Access nel file ACCDB scelto come database Access, l'importante è che siano presenti le tre tabelle prima citate. Il file `Database1.accdb` è un modello che contiene le tabelle usate dal programma, ovviamente inizialmente vuote, e che può essere quindi usato come nuovo database o per adattare uno preesistente.
 
 La migrazione automatica dei dati verrà eseguita con cadenza giornaliera, ovvero lo scheduler del programma avvia ogni giorno, ad un orario stabilito dall'utente, la procedura per il trasferimento dei dati delle due tabelle relativi all'intera giornata precedente. Il seguente diagramma di flusso schematizza i passaggi di questa procedura:
 

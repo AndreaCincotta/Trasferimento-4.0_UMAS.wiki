@@ -89,7 +89,7 @@ La migrazione automatica dei dati verrà eseguita con cadenza giornaliera, ovver
 
 Il programma è pensato per garantire la riuscita della procedura anche in caso di errori imprevisti, per fare ciò è previsto che in caso di fallimento della procedura questa venga ritentata nuovamente in automatico fin quando non avrà successo. Il tempo di attesa tra due tentativi successivi è regolato da un timer, che può essere impostato anche run-time al valore che si desidera (in minuti).
 
-Dunque, per come è struttura il codice, il programma è resistente a qualunque problema di carattere temporaneo, ad esempio se il server SQL fosse irraggiungibile (anche per un lungo lasso di tempo) tutte le giornate verrebbero messe in coda e le relative procedure verrebbero provate continuamente finché non avranno successo.
+Dunque, per come è strutturato il codice, il programma è resistente a qualunque problema di carattere temporaneo, ad esempio se il server SQL fosse irraggiungibile (anche per un lungo lasso di tempo) tutte le giornate verrebbero messe in coda e le relative procedure verrebbero provate continuamente finché non avranno successo.
 
 ![program_fsm_PNG](https://user-images.githubusercontent.com/48367624/170492520-5dc28978-a9d5-4857-9570-76dbe981237b.png)
 

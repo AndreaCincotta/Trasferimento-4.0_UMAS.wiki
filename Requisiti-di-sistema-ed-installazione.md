@@ -89,7 +89,7 @@ default_trigger_hour = 16
 default_trigger_minutes = 15
 ~~~
 
-Come sarà meglio chiarito nelle seguenti sezioni, questi parametri sono le impostazioni di default che il programma carica al suo avvio, leggendo il file `default_parameters.ini`, e che possono essere cambiati in ogni momento a run-time tramite l'apposita sezione della GUI.
+Come sarà meglio chiarito nelle seguenti sezioni, questi parametri sono le impostazioni di default che il programma carica al suo avvio, leggendo il file `default_parameters.ini`, e che possono essere cambiate in ogni momento a run-time tramite l'apposita sezione della GUI.
 
 Si noti che, a differenza della modifica tramite interfaccia grafica, l'editing del file INI non è in alcun modo soggetto a controlli relativi ad eventuali errori di formato, e bisogna porre quindi particolare attenzione durante la sua modifica.
 Normalmente comunque si rende necessario modificare questo file di configurazione solo una volta in fase di installazione.

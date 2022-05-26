@@ -8,6 +8,8 @@ In questa sezione è descritta in modo sintetica la logica del programma svilupp
 
 I dati di processo della macchina DMG sono continuamente acquisiti da un PC nella rete locale dell'azienda, in quale li inserisce in un database SQL apposito. Tale PC è quindi un server SQL a cui il programma può eseguire query tramite il protocollo TCP/IP per recuperare i dati di interesse.
 
+### Struttura database
+
 Si è stabilito che i dati da trasferire sono quelli contenuti nelle tabelle `Cycle` e `Alarm`, i cui schemi sono riportati a seguire.
 
 <html xmlns:v="urn:schemas-microsoft-com:vml"
@@ -80,6 +82,8 @@ NumeroRecordAlarm | Numerico |
 _visualizzazione struttura Access della tabella `DateProcessed`_
 
 Naturalmente è possibile avere qualsiasi altra tabella, maschera o altro elemento disponibile su Access nel file ACCDB scelto come database Access, l'importante è che siano presenti le tre tabelle prima citate. Il file `Database1.accdb` è un modello che contiene le tabelle usate dal programma, ovviamente inizialmente vuote, e che può essere quindi usato come nuovo database o per adattare uno preesistente.
+
+### Procedura giornaliera e recupero manuale
 
 La migrazione automatica dei dati verrà eseguita con cadenza giornaliera, ovvero lo scheduler del programma avvia ogni giorno, ad un orario stabilito dall'utente, la procedura per il trasferimento dei dati delle due tabelle relativi all'intera giornata precedente. Il seguente diagramma di flusso schematizza i passaggi di questa procedura:
 

@@ -35,4 +35,6 @@ DMG_MORI_Messenger_V2 | dbo | Cycle | StopTimeUtc | 10 | NULL | YES | datetime2 
 </html>
 *schema della tabella 'Cycle'*
 
+**_fdhds_**
+
 END
